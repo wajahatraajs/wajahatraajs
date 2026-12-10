@@ -1,43 +1,51 @@
 
-# Hi, I'm Wajahat Usman 👋
+# Wajahat Usman 👋
 
 ### Business Operations | CRM Management | B2B Research | Digital Technologies
 
-I'm a graduate in English Literature and Linguistics with professional experience in sales operations, CRM administration, B2B research, travel operations, and administrative support.
+Business operations professional with experience in CRM administration, B2B prospect research, sales operations, data management, and travel operations.
 
-I have worked with CRM databases, conducted business prospect research, managed sales pipeline records, prepared travel quotations and itineraries, and supported day-to-day operational activities.
+I enjoy combining business knowledge with digital tools to organize information, improve workflows, and support better business decisions.
 
-I'm interested in combining business operations and research with technology to develop practical solutions, improve workflows, and make business processes more efficient.
+---
 
-### 💼 Professional Experience
+### 💼 Core Expertise
 
-- **Sales Operations & CRM:** NetHunt CRM administration, customer records, pipeline management, and workflow coordination.
-- **B2B Research:** Prospect identification, company research, lead generation, and lead qualification.
-- **Business Operations:** Documentation, supplier coordination, quotations, and administrative support.
-- **Data Management:** Data collection, processing, reporting, and database maintenance.
-- **Travel Operations:** Travel itineraries, international ticketing, bookings, and supplier coordination.
+- Sales Operations & CRM Administration
+- B2B Prospect Research & Lead Generation
+- Market & Company Research
+- Data Management & Reporting
+- Business Operations & Administration
+- Travel Operations & Coordination
 
-### 🛠️ Skills & Tools
+### 🛠️ Tools & Skills
 
-- **CRM:** NetHunt CRM, Customer Relationship Management
-- **Research:** B2B Research, Market Research, Lead Generation
-- **Productivity:** Microsoft Excel, Word, Microsoft Office
-- **Operations:** Sales Operations, Workflow Management, Data Management
-- **Business Support:** Documentation, Reporting, Supplier Coordination
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Word](https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white)
+![CRM](https://img.shields.io/badge/CRM_Management-176B87?style=for-the-badge)
+![Research](https://img.shields.io/badge/B2B_Research-34495E?style=for-the-badge)
+![Data](https://img.shields.io/badge/Data_Management-52796F?style=for-the-badge)
 
-### 🚀 Currently Exploring
+**Platforms:** NetHunt CRM, Microsoft Office, LinkedIn, Google Workspace.
 
-- Artificial Intelligence and Automation
-- Python and Programming Fundamentals
-- Web Development
-- Business Process Automation
-- Data Analysis and Visualization
+### 🚀 Featured Projects
 
-### 📂 Projects
+**1. B2B Lead Research & CRM Management System**
 
-I'm building a collection of practical projects demonstrating my experience and developing capabilities in business operations, research, data management, and digital technologies.
+A practical demonstration of B2B prospect research, lead qualification, CRM pipeline tracking, and business reporting.
 
-More projects coming soon!
+[Explore Project →](https://github.com/wajahatraajs/b2b-lead-research-crm)
+
+**2. More Projects Coming Soon**
+
+Business intelligence, workflow improvement, AI-assisted research, and automation projects.
+
+### 📚 Currently Developing
+
+- AI-assisted business workflows
+- Business process automation
+- Data analysis and visualization
+- Digital productivity tools
 
 ### 🎓 Education
 
@@ -46,5 +54,9 @@ Mirpur University of Science & Technology (MUST)
 
 ### 🤝 Let's Connect
 
-- **LinkedIn:** [Wajahat Usman](https://linkedin.com/in/wajahatraajs)
-- **GitHub:** [@wajahatraajs](https://github.com/wajahatraajs)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/wajahatraajs)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/wajahatraajs)
+
+**Location:** Mirpur, Pakistan  
+**Availability:** Open to Remote Opportunities
