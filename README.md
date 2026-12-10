@@ -1,4 +1,10 @@
 
+<p align="center">
+  <img src="profile-banner.png"
+       width="100%"
+       alt="Wajahat Usman - Business and Technology Portfolio">
+</p>
+
 # Wajahat Usman 👋
 
 ### Business Operations | CRM Management | B2B Research | Digital Technologies
